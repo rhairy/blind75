@@ -1,0 +1,21 @@
+[project]
+name = "rhairy-blind75"
+version = "0.1.0"
+description = "blind75"
+authors = [
+    {name = "catdude91"}
+]
+requires-python = ">=3.14"
+dependencies = [
+]
+
+[dependency-groups]
+dev = [
+    "poetry (>=2.3.4,<3.0.0)",
+    "pytest (>=9.0.3,<10.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
