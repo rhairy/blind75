@@ -1,5 +1,3 @@
-import pytest
-
 from rhairy_blind75.product_except_self import product_except_self
 
 
